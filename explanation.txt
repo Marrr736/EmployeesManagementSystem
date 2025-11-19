@@ -1,0 +1,62 @@
+Client is Frontend,
+Client:
+- all client components (folders)
+  - Dashboard (is only the sidebar on the left side)
+  - EmployeeCalendar (is the calendar for the employee only)
+  - Login (contains the flipping menu with sogin and signup)
+  - ManagerCalendar (is the calendar view for the manager only (with the team selection on the right side))
+  - TimeOffRequest (is the request Time Off page from the EMPLOYEE)
+  - TimeOffApprove (is the approve time off page from the MANAGER)
+
+- React is a framework, that provides functionality for web applications
+- consists of react components
+- a react component is consists of javascript, html and css code
+- the html code is embedded as a return value in the javascript classes
+- the css file is the stylesheet which defines the design
+Exmple:
+  - Dashboard:
+    1. We have a dashboard folder
+    2. Inside that folder we have a javascript and a css file
+    3. Html is inside the javascript file
+    4. This structure is a react component
+    
+    How most components look like:
+    - in the top we define constants, that will be used in our component
+          ( e.g const[email, setEmail] = useState("") )
+    - most react components have a "fetch" method
+          ( e.g const response = await fetch(`/getAllTimeOffs?email=${email}`); )
+          - this is where the frontend sends something to the backend
+    - the return value of the component is the html
+
+
+Server is Backend,
+Server:
+- models
+  - Database models
+  - MongoDB representation
+  - looks like a normal class
+  - Every javascript file inside the /models folder is a database table
+- routes
+  - define the path where frontend and backend communicate with each other
+  - the communication happens via the Rest API
+  - Rest API Calls are POST, PUT, DELETE, GET
+  - Routes define the location of our functionality for the Rest API 
+- controllers
+  - contains all the logic of the backend 
+  - add/remove/update stuff in the database
+    - for example, when a user signs up, it gets added to the database
+  - controller methods always have a request and a response (req, res)
+  - request is coming from the frontend
+  - response is what the backend sends back
+
+Rest API:
+  - Is a way/standard of communicating for web applications
+  - It is NOT a protocol
+  - Communication via web works for example with http
+  - Http has nothing to do with REST API
+  - So, Rest API is a standard on how we can communicate
+  - Supports Operations like POST, PUT, DELETE, GET
+  - A message that comes via REST contains a body and a request type (also a header)
+  Example: /login --> is the path where the communication happens
+  Rest Call = POST, because we are posting data to the backend
+  Message body contains email and password (because we want to verify that in the backend, e.g check if the user already exists in the dastabase)

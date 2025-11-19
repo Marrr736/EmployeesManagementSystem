@@ -1,0 +1,129 @@
+.team-management-container {
+    margin: 20px auto;
+    max-width: 800px;
+    border-left: 2px solid #ccc; /* Left side line */
+    border-right: 2px solid #ccc; /* Right side line */
+    padding: 20px; /* Spacing around the content inside the container */
+}
+
+.form-title {
+    margin-bottom: 20px;
+    text-align: center; /* Centering the title */
+}
+
+.create-team-button,
+.team-name-button,
+.delete-button,
+.remove-member-button,
+.add-member-button,
+.save-team-button {
+    background-color: white;
+    border: 1px solid #ddd; /* Thin border for the buttons */
+    color: #333;
+    padding: 8px 15px;
+    cursor: pointer;
+    outline: none;
+    font-size: 14px;
+}
+
+.create-team-button:hover,
+.team-name-button:hover,
+.delete-button:hover,
+.remove-member-button:hover,
+.add-member-button:hover,
+.save-team-button:hover {
+    background-color: #f8f8f8;
+    border-color: #bbb;
+}
+
+.create-team-button {
+    display: block;
+    width: 100%; /* Full width */
+    box-sizing: border-box; /* Include padding and border in the width */
+    margin-bottom: 20px;
+}
+
+.create-team-form,
+.team-list {
+    background-color: #f9f9f9; /* Light grey background */
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+.team-item {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: white; /* White background for team items */
+    border-bottom: 1px solid #eee; /* Bottom border for each team item */
+}
+
+.team-name-button {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.delete-button {
+    margin-left: 10px;
+}
+
+.team-members {
+    margin-top: 10px;
+    padding-top: 10px; /* Space above team members list */
+    border-top: 1px solid #eee; /* Separating members from the team name */
+}
+
+.members-title {
+    margin-bottom: 10px;
+}
+
+.member-item {
+    display: flex;  /* Aligns the email and remove button inline */
+    align-items: center;  /* Centers items vertically */
+    margin-bottom: 5px;
+    font-size: 16px;  /* Ensures text is readable */
+}
+
+.member-item span {
+    margin-right: 10px;  /* Adds some space between the email and the remove button */
+}
+
+.remove-member-button {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.remove-member-button:hover {
+    color: red;  /* Adds a visual cue on hover */
+}
+
+.member-item button {
+    margin-left: 10px;
+}
+
+.member-select {
+    margin-top: 10px; /* Space above the select control */
+    margin-bottom: 10px; /* Space below the select control */
+}
+
+.team-member-select {
+    width: 100%; /* Ensuring the select takes full width */
+    margin-bottom: 10px; /* Space below the select before the button */
+}
+
+.delete-button,
+.remove-member-button {
+    font-size: 18px; /* Increase font size for visibility */
+    color: red; /* Color the emoji red */
+    padding: 4px 8px; /* Adjust padding around the emoji */
+    border: none; /* Remove any borders */
+    background: transparent; /* Remove any background styles */
+    cursor: pointer; /* Ensure it appears clickable */
+}
+
+.delete-button:hover,
+.remove-member-button:hover {
+    background-color: #f8f8f8; /* Subtle hover effect */
+}

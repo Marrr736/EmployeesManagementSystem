@@ -1,0 +1,3 @@
+Backend:
+1.Open a terminal in C:\Maralv3\Maral\server
+2.type "npm run devStart"

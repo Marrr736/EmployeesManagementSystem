@@ -1,0 +1,154 @@
+.timeOffRequest {
+    width: 80%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  .timeOffForm {
+    margin-bottom: 20px;
+  }
+  
+  .timeOffForm label {
+    display: block;
+    margin: 10px 0 5px;
+  }
+  
+  .timeOffForm input,
+  .timeOffForm select,
+  .timeOffForm textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  
+  .timeOffForm button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  .timeOffForm button:hover {
+    background-color: #45a049;
+  }
+
+  .timeOffSectionsContainer {
+  display: flex;
+  justify-content: space-around;
+}
+
+.timeOffSection {
+  width: 30%;
+}
+
+.timeOffItem {
+  list-style: none; /* Remove bullets */
+  cursor: pointer;
+  padding: 10px;
+  margin-bottom: 5px; /* Add spacing between items */
+  border-radius: 5px; /* Optional: rounded corners */
+  transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+.timeOffItem:hover {
+  background-color: #e8e8e8; /* Light grey background on hover for all items */
+}
+
+.timeOffTitle {
+  font-weight: bold;
+}
+
+.timeOffDetails {
+  padding: 10px;
+  background-color: #f9f9f9; /* Slightly different background for expanded details */
+  margin-top: 5px;
+}
+
+.timeOffDetails p {
+  margin: 5px 0;
+}
+
+/* Status-based coloring */
+.timeOffItem[status="Approved"] {
+  background-color: #d4edda; /* Light green for approved items */
+}
+
+.timeOffItem[status="Pending"] {
+  background-color: #fff3cd; /* Light yellow for pending items */
+}
+
+.timeOffItem[status="Rejected"] {
+  background-color: #f8d7da; /* Light red for rejected items */
+}
+  
+  .timeOffSectionsContainer {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .timeOffSection {
+    width: 30%;
+  }
+  
+  .separator {
+    background-color: #ccc;
+    width: 1px;
+    height: auto;
+  }
+  
+  .timeOffItem:last-child {
+    border-bottom: none;
+  }
+
+  /* */
+  .timeOffSectionsContainer {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .timeOffSection {
+    width: 30%;
+  }
+  
+  .timeOffItem {
+    list-style: none; /* Remove bullets */
+    cursor: pointer;
+    padding: 10px;
+    margin-bottom: 5px; /* Add spacing between items */
+    border-radius: 5px; /* Optional: rounded corners */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+  }
+  
+  .timeOffItem:hover {
+    background-color: #e8e8e8; /* Light grey background on hover for all items */
+  }
+  
+  .timeOffTitle {
+    font-weight: bold;
+  }
+  
+  .timeOffDetails {
+    padding: 10px;
+    background-color: #f9f9f9; /* Slightly different background for expanded details */
+    margin-top: 5px;
+  }
+  
+  .timeOffDetails p {
+    margin: 5px 0;
+  }
+  
+  /* Status-based coloring */
+  .timeOffItem[status="Approved"] {
+    background-color: #d4edda; /* Light green for approved items */
+  }
+  
+  .timeOffItem[status="Pending"] {
+    background-color: #fff3cd; /* Light yellow for pending items */
+  }
+  
+  .timeOffItem[status="Rejected"] {
+    background-color: #f8d7da; /* Light red for rejected items */
+  }

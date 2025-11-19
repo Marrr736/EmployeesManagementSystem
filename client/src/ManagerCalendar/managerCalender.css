@@ -1,0 +1,192 @@
+.calendar-container {
+    display: flex;
+    width: 100%;
+    background: #f4f6f9; /* Light background color */
+}
+
+.calendar {
+    flex: 3; /* Calendar takes more space */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-sidebar {
+    flex: 1; /* Sidebar takes less space */
+    background-color: #e8f0f2; /* Slightly different background for distinction */
+    padding: 20px;
+    height: 100vh; /* Full height */
+    overflow-y: auto; /* Allows scrolling */
+}
+
+.team-item {
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    background-color: #d1e0e2; /* Lighter than sidebar background */
+    border-radius: 4px;
+}
+
+.team-item:hover {
+    background-color: #b8c7c9; /* Darker on hover */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e1e8ed;
+    width: 100%;
+    padding: 10px;
+}
+
+.header h2 {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.header button {
+    margin: 0 5px;
+}
+
+.weekdays, .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    width: 100%;
+}
+
+.weekday, .day {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #f4f6f9; /* Light background for clarity */
+    color: #2c3e50; /* Dark color for contrast and readability */
+    border-right: 1px solid #e1e8ed; /* Light borders for a subtle separation */
+    border-bottom: 1px solid #e1e8ed;
+    height: calc((100vh - 160px) / 5);
+}
+
+.weekday {
+    height: 30px;
+    font-weight: bold;
+}
+
+.day {
+    flex-grow: 1;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.team-members {
+    background-color: #f0f0f0; 
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.member-item {
+    padding: 5px;
+    font-size: 14px;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+}
+
+.member-item {
+    padding: 5px;
+    font-size: 14px;
+    cursor: grab; /* Indicates that it's draggable */
+    user-select: none; /* Prevents text selection */
+}
+
+.day {
+    position: relative; /* Needed to position the day-number absolutely within it */
+    flex-grow: 1;
+    cursor: pointer;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+.day-number {
+    position: absolute;
+    top: 5px; /* Adjust as needed */
+    right: 5px; /* Adjust as needed */
+    color: #2c3e50; /* A darker shade for visibility, can change as per theme */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.day-content {
+    overflow-y: scroll; /* Allows vertical scrolling */
+    max-height: 100px; /* Adjust as per your requirement */
+    width: 100%;
+    text-align: center;
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+/* Hide scrollbar for WebKit browsers (Chrome, Safari) */
+.day-content::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+}
+
+/* Hide scrollbar for other browsers */
+.day-content {
+    scrollbar-width: none; /* For Firefox */
+    -ms-overflow-style: none; /* For Internet Explorer and Edge */
+}
+
+.day.empty {
+    background-color: transparent; /* For days not part of the current month */
+}
+
+.day:hover {
+    background-color: #eef4f9; /* Lighter background on hover */
+}
+
+.member-item:last-child {
+    border-bottom: none;
+}
+
+.schedule-form {
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+.schedule-form label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.schedule-form input,
+.schedule-form select,
+.schedule-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.schedule-box {
+    padding: 5px;
+    margin-top: 4px;
+    background-color: #a2d9ce; /* Light teal, for example */
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.schedule-box:hover {
+    background-color: #76c7b7;
+}
